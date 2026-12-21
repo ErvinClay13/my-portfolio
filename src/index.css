@@ -105,6 +105,7 @@ figcaption { margin-top: 10px; font-size: 15px; color: var(--soft); }
 .more-grid img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; border-radius: 10px; background: #111; border: 1px solid #dcdfd8; margin-bottom: 16px; }
 .kind { color: var(--soft); font-size: 15px; margin-bottom: 8px; }
 .more-grid a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+.more-stack { margin-top: 8px; font-size: 15px; color: #5b6157; }
 .more-link { margin-top: 36px; }
 .more-link a { font-weight: 700; }
 

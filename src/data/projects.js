@@ -9,6 +9,8 @@ import exam from "../assets/work/exam.webp";
 import allieLog from "../assets/work/allie-log.webp";
 import allie from "../assets/work/allie.webp";
 import djDej from "../assets/work/dj-dej.webp";
+import resinGeeks from "../assets/work/resin-geeks.webp";
+import vogue4me from "../assets/work/vogue4me.webp";
 import mayaLuxoJump from "../assets/video/maya-luxo-jump.mp4";
 import mayaLuxoJumpPoster from "../assets/video/maya-luxo-jump.webp";
 import mayaLuxoBasketball from "../assets/video/maya-luxo-basketball.mp4";
@@ -149,6 +151,7 @@ export const more = [
     image: exam,
     url: "https://exam-junkie.vercel.app/",
     link: "Try the practice tests",
+    stack: ["HTML", "CSS", "JavaScript", "Vercel"],
   },
   {
     title: "Allie AI Resume",
@@ -157,6 +160,7 @@ export const more = [
     image: allie,
     url: "https://ervinclay13.github.io/Allie-AI-Resume/",
     link: "Open the app",
+    stack: ["React", "Vite", "Node.js", "Express", "OpenAI API", "Render"],
   },
   {
     title: "DJ Dej",
@@ -165,5 +169,24 @@ export const more = [
     image: djDej,
     url: "https://github.com/ErvinClay13/Dj-Dej-Website",
     link: "Read the code",
+    stack: ["React", "Vite", "EmailJS", "Google reCAPTCHA"],
+  },
+  {
+    title: "Resin Geeks",
+    kind: "Client website",
+    text: "An epoxy flooring company's site with its services, a video portfolio of finished floors and a quote form.",
+    image: resinGeeks,
+    url: "https://ervinclay13.github.io/Resin-Geeks/",
+    link: "Visit the site",
+    stack: ["React", "Vite", "GitHub Pages"],
+  },
+  {
+    title: "Vogue 4Me 360",
+    kind: "Client website",
+    text: "A photo booth rental company's site: 360 booth, selfie station, magazine booth and audio guestbook, with a gallery and booking form.",
+    image: vogue4me,
+    url: "https://ervinclay13.github.io/Vogue360-website/",
+    link: "Visit the site",
+    stack: ["HTML", "CSS", "JavaScript", "EmailJS", "GitHub Pages"],
   },
 ];

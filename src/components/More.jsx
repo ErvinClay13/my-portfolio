@@ -13,6 +13,7 @@ function More() {
               <h3>{m.title}</h3>
               <p className="kind">{m.kind}</p>
               <p>{m.text}</p>
+              {m.stack && <p className="more-stack">Built with {m.stack.join(", ")}</p>}
               {m.url && (
                 <a href={m.url} target="_blank" rel="noopener noreferrer">
                   {m.link}
