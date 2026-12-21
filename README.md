@@ -1,8 +1,32 @@
-# React + Vite
+# Ervin Clay Jr — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio: **https://ervinclay13.github.io/my-portfolio/**
 
-Currently, two official plugins are available:
+Built with React and Vite, deployed to GitHub Pages.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Updating content
+
+All content lives in `src/data/`, so updating the site never means editing layout code:
+
+| File | What it controls |
+| --- | --- |
+| `profile.js` | Name, headline, about text, links, experience, education |
+| `projects.js` | The big app sections (`featured`), the film section (`film`) and the smaller cards (`more`) |
+| `skills.js` | Skill groups in the About section |
+
+To add a smaller project, put an image in `src/assets/work/`, import it at the top of `projects.js`, and add an entry to `more`. Update `status` in `featured` when an app launches.
+
+## Deploy
+
+```bash
+npm run deploy
+```
+
+Builds to `dist/` and publishes it to the `gh-pages` branch.

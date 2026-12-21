@@ -1,35 +1,28 @@
-import React from "react";
-import Heading from "./components/Heading";
-import AboutMe from "./components/AboutMe";
-import GetInTouch from "./components/GetInTouch";
-import MySkillset from "./components/MySkillset";
-import MyWork from "./components/MyWork";
-import MyTechnologies from "./components/MyTechnologies";
-import Education from "./components/Education";
-import SelfTaught from "./components/SelfTaught";
-import Motivation from "./components/Motivation";
-import ContactMe from "./components/ContactMe";
+import Nav from "./components/Nav";
+import Hero from "./components/Hero";
+import Projects from "./components/Projects";
+import Film from "./components/Film";
+import More from "./components/More";
+import About from "./components/About";
+import Contact from "./components/Contact";
 import Footer from "./components/Footer";
-
-
 
 function App() {
   return (
     <>
-      
-      <Heading />
-      <AboutMe />
-      <GetInTouch />
-      <MyWork />
-      <MyTechnologies />
-      <MySkillset />
-      <Education />
-      <SelfTaught />
-      <Motivation />
-      <ContactMe />
+      <a className="skip-link" href="#main">
+        Skip to content
+      </a>
+      <Nav />
+      <main id="main">
+        <Hero />
+        <Projects />
+        <Film />
+        <More />
+        <About />
+        <Contact />
+      </main>
       <Footer />
-     
-      
     </>
   );
 }

@@ -1,18 +1,30 @@
-import "./footer.css";
-import ApeCode from "../assets/ApeCode.png";
-
+import { profile } from "../data/profile";
 
 function Footer() {
-    return (
-        <>
-        <div className="footerContainer">
-           <p>&copy; {new Date().getFullYear()} Ervin Clay Jr Portfolio | Powered by APE CODE</p>
-           <div>
-          <img className="apeCodeImg2" src={ApeCode} alt="" />
-        </div> 
-        </div>
-        </>
-    );
+  return (
+    <footer className="footer">
+      <div className="container footer-inner">
+        <p>
+          © {new Date().getFullYear()} {profile.name}
+        </p>
+        <p>
+          <a href={profile.links.github} target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+          {profile.links.linkedin && (
+            <>
+              {" · "}
+              <a href={profile.links.linkedin} target="_blank" rel="noopener noreferrer">
+                LinkedIn
+              </a>
+            </>
+          )}
+          {" · "}
+          <a href={`mailto:${profile.email}`}>Email</a>
+        </p>
+      </div>
+    </footer>
+  );
 }
 
 export default Footer;

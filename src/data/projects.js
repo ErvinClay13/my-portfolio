@@ -1,0 +1,137 @@
+import signaire from "../assets/work/signaire.webp";
+import grid from "../assets/work/grid.webp";
+import phyreLogo from "../assets/work/phyre-logo.webp";
+import phyreHawt from "../assets/work/phyre-hawt.webp";
+import fox2 from "../assets/work/fox-2.webp";
+import foxFriends from "../assets/work/fox-friends.webp";
+import foxFall from "../assets/work/fox-fall.webp";
+import exam from "../assets/work/exam.webp";
+import helloAllie from "../assets/work/hello-allie.webp";
+import allie from "../assets/work/allie.webp";
+import djDej from "../assets/work/dj-dej.webp";
+import walk from "../assets/work/maya-walk.webp";
+import phyreDemo from "../assets/video/phyre-demo.mp4";
+import phyrePoster from "../assets/video/phyre-poster.webp";
+import foxDemo from "../assets/video/alphafox-demo.mp4";
+import foxPoster from "../assets/video/alphafox-poster.webp";
+
+// The big sections. `theme` picks the colors in index.css.
+// Update `status` as each app launches.
+export const featured = [
+  {
+    id: "signaire",
+    theme: "signaire",
+    title: "Signaire",
+    status: "Live website",
+    summary:
+      "E-signatures for freelancers and small businesses. Upload a PDF or Word file, place the fields, and send it. Signers finish in the browser without making an account.",
+    points: [
+      "Every signed copy ends with a certificate: who signed, when, from where, and a fingerprint of the original file",
+      "Signers can highlight any passage and get a plain-English explanation from Claude before they sign",
+      "Signing order, reminders, templates, bulk send and custom branding",
+    ],
+    stack: ["Next.js", "React", "TypeScript", "Supabase", "Stripe", "Claude API"],
+    links: [{ label: "Visit usesignaire.com", url: "https://www.usesignaire.com/" }],
+    windows: [{ src: signaire, alt: "Signaire home page: Get documents signed, without the fuss or the price tag" }],
+  },
+  {
+    id: "phyre",
+    theme: "phyre",
+    title: "PHYRE",
+    status: "In closed testing on Google Play",
+    summary:
+      "A dating and social app for Android, with nearby profiles, matching, chat, live streams and video calls. I built the app and the server behind it.",
+    points: [
+      "Hawt Dating pairs two people on their answers to 10 questions, then reveals the match",
+      "Ignite video calls start only after one person asks and the other accepts",
+      "Blocking, reporting, and chat photos that stay blurred until tapped",
+    ],
+    stack: ["React Native", "Expo", "Node.js", "Express", "Firebase", "Agora", "RevenueCat"],
+    links: [],
+    logo: phyreLogo,
+    // Demo recorded on a test account, no sound. The town name is blurred.
+    video: { src: phyreDemo, poster: phyrePoster, label: "PHYRE demo video, 1 minute, no sound" },
+    phones: [
+      { src: phyreHawt, alt: "PHYRE Hawt Dating screen explaining how the 10-question match works" },
+    ],
+  },
+  {
+    id: "alpha-fox",
+    theme: "fox",
+    title: "Alpha Fox",
+    status: "In testing, coming to Google Play",
+    summary:
+      "A learning app for children ages 2 to 9. Kids explore a world of letters, reading, math and science with a fox and his friends, and the lessons grow with them.",
+    points: [
+      "16 learning games, including 3D games where kids run, fish and dance with the fox",
+      "First words in Spanish and French, read-aloud stories and printable worksheets",
+      "No ads or tracking. A child's name and progress stay on the device, with a dashboard for parents",
+    ],
+    stack: ["React Native", "Expo", "Three.js", "React Three Fiber"],
+    links: [{ label: "See the Alpha Fox site", url: "https://ervinclay13.github.io/alpha-fox/" }],
+    video: { src: foxDemo, poster: foxPoster, label: "Alpha Fox demo video with sound, 1 minute 14 seconds" },
+    phones: [
+      { src: fox2, alt: "Alpha Fox 3D running game: find the letter N" },
+    ],
+  },
+  {
+    id: "grid-ops",
+    theme: "grid",
+    title: "Grid Ops Trainer",
+    status: "Live web app",
+    summary:
+      "Practice for new utility engineers on real kinds of problems: storm restoration order, transformer loading, voltage drop, solar interconnection, and switching and tagging.",
+    points: [
+      "Shows the computed answer with each step of the math",
+      "The Claude API plays a senior engineer who explains the result in plain language",
+      "Calculations are separate, testable modules, so the AI explains the numbers but never makes them up",
+    ],
+    stack: ["React", "Vite", "Node.js", "Express", "Claude API"],
+    links: [
+      { label: "Try the trainer", url: "https://grid-ops-trainer.vercel.app" },
+      { label: "Read the code", url: "https://github.com/ErvinClay13/Grid-Ops-Trainer" },
+    ],
+    windows: [{ src: grid, alt: "Grid Ops Trainer storm restoration exercise" }],
+  },
+];
+
+export const film = {
+  stills: [
+    { src: foxFriends, alt: "Alpha Fox's friends cheering on a hill", caption: "Alpha Fox and friends, Months of the Year" },
+    { src: foxFall, alt: "Autumn scene from the Months of the Year song", caption: "Fall, from the same song" },
+    { src: walk, alt: "A 3D character mid-stride in a walk cycle", caption: "Walk cycle, animated by hand in Maya" },
+  ],
+};
+
+export const more = [
+  {
+    title: "Exam Junkie",
+    kind: "Web app, in development",
+    text: "Timed practice tests with explained answers for utility, CDL and ASVAB exams.",
+    image: exam,
+    url: "https://exam-junkie.vercel.app/",
+    link: "Try the practice tests",
+  },
+  {
+    title: "Hello Allie",
+    kind: "Mobile app",
+    text: "A voice assistant that answers out loud and turns plain requests into reminders.",
+    image: helloAllie,
+  },
+  {
+    title: "Allie AI Resume",
+    kind: "Web app",
+    text: "Enter your background and Allie drafts the resume. A separate server keeps the AI key private.",
+    image: allie,
+    url: "https://ervinclay13.github.io/Allie-AI-Resume/",
+    link: "Open the app",
+  },
+  {
+    title: "DJ Dej",
+    kind: "Client website",
+    text: "A Chicago DJ's site with services, media and a spam-protected booking form.",
+    image: djDej,
+    url: "https://github.com/ErvinClay13/Dj-Dej-Website",
+    link: "Read the code",
+  },
+];
