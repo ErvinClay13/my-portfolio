@@ -9,7 +9,16 @@ import exam from "../assets/work/exam.webp";
 import allieLog from "../assets/work/allie-log.webp";
 import allie from "../assets/work/allie.webp";
 import djDej from "../assets/work/dj-dej.webp";
-import walk from "../assets/work/maya-walk.webp";
+import mayaLuxoJump from "../assets/video/maya-luxo-jump.mp4";
+import mayaLuxoJumpPoster from "../assets/video/maya-luxo-jump.webp";
+import mayaLuxoBasketball from "../assets/video/maya-luxo-basketball.mp4";
+import mayaLuxoBasketballPoster from "../assets/video/maya-luxo-basketball.webp";
+import mayaBaseball from "../assets/video/maya-baseball.mp4";
+import mayaBaseballPoster from "../assets/video/maya-baseball.webp";
+import mayaWalk from "../assets/video/maya-walk.mp4";
+import mayaWalkPoster from "../assets/video/maya-walk.webp";
+import mayaMash from "../assets/video/maya-mash.mp4";
+import mayaMashPoster from "../assets/video/maya-mash.webp";
 import phyreDemo from "../assets/video/phyre-demo.mp4";
 import phyrePoster from "../assets/video/phyre-poster.webp";
 import foxDemo from "../assets/video/alphafox-demo.mp4";
@@ -121,7 +130,14 @@ export const film = {
   stills: [
     { src: foxFriends, alt: "Alpha Fox's friends cheering on a hill", caption: "Alpha Fox and friends, Months of the Year" },
     { src: foxFall, alt: "Autumn scene from the Months of the Year song", caption: "Fall, from the same song" },
-    { src: walk, alt: "A 3D character mid-stride in a walk cycle", caption: "Walk cycle, animated by hand in Maya" },
+  ],
+  // Viewport playblasts from Maya classes, spring 2021, cropped to 3:2 and looped.
+  maya: [
+    { src: mayaLuxoJump, poster: mayaLuxoJumpPoster, caption: "A desk lamp jumps a pit of spikes" },
+    { src: mayaLuxoBasketball, poster: mayaLuxoBasketballPoster, caption: "Two lamps play basketball" },
+    { src: mayaBaseball, poster: mayaBaseballPoster, caption: "Baseball pitch, Stewart rig by Animation Mentor" },
+    { src: mayaWalk, poster: mayaWalkPoster, caption: "Walk cycle" },
+    { src: mayaMash, poster: mayaMashPoster, caption: "Effects study with MASH" },
   ],
 };
 

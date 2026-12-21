@@ -83,6 +83,14 @@ a { color: inherit; text-underline-offset: 4px; }
 .film-text .lede + p { margin-top: 16px; max-width: 40em; }
 .stills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .stills img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
+.stills-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.maya { margin-top: clamp(40px, 5vw, 72px); }
+.maya h3 { font-size: clamp(22px, 2.2vw, 30px); font-weight: 800; }
+.maya > p { margin-top: 10px; color: var(--soft); max-width: 40em; }
+.maya-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; margin-top: 22px; }
+.maya-grid figure { grid-column: span 2; }
+.maya-grid figure:nth-child(-n + 2) { grid-column: span 3; }
+.maya-grid video { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; border-radius: 6px; background: #222; }
 figcaption { margin-top: 10px; font-size: 15px; color: var(--soft); }
 .kids { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; margin-top: clamp(36px, 5vw, 64px); background: #8fd6ff; color: #12263f; border-radius: 12px; overflow: hidden; }
 .kids > div { padding: clamp(22px, 3.4vw, 48px); }
@@ -131,6 +139,8 @@ figcaption { margin-top: 10px; font-size: 15px; color: var(--soft); }
   .nav nav { width: 100%; justify-content: space-between; }
   html { scroll-padding-top: 96px; }
   .stills { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .maya-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .maya-grid figure, .maya-grid figure:nth-child(-n + 2) { grid-column: auto; }
   .more-grid article, .more-grid article:nth-child(-n + 2) { grid-column: 1 / -1; }
   .project-logo { margin-left: -18px; }
 }
