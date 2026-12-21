@@ -136,7 +136,7 @@ export const film = {
     { src: mayaLuxoJump, poster: mayaLuxoJumpPoster, caption: "A desk lamp jumps a pit of spikes. I modeled and rigged the lamp myself" },
     { src: mayaLuxoBasketball, poster: mayaLuxoBasketballPoster, caption: "Two lamps play basketball, using my lamp rig" },
     { src: mayaBaseball, poster: mayaBaseballPoster, caption: "Baseball pitch, Stewart rig by Animation Mentor" },
-    { src: mayaWalk, poster: mayaWalkPoster, caption: "Walk cycle, mannequin rig provided by my class" },
+    { src: mayaWalk, poster: mayaWalkPoster, caption: "Walk cycle" },
     { src: mayaMash, poster: mayaMashPoster, caption: "Effects study with MASH" },
   ],
 };
