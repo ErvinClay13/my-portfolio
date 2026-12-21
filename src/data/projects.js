@@ -6,7 +6,7 @@ import fox2 from "../assets/work/fox-2.webp";
 import foxFriends from "../assets/work/fox-friends.webp";
 import foxFall from "../assets/work/fox-fall.webp";
 import exam from "../assets/work/exam.webp";
-import helloAllie from "../assets/work/hello-allie.webp";
+import allieLog from "../assets/work/allie-log.webp";
 import allie from "../assets/work/allie.webp";
 import djDej from "../assets/work/dj-dej.webp";
 import walk from "../assets/work/maya-walk.webp";
@@ -14,6 +14,8 @@ import phyreDemo from "../assets/video/phyre-demo.mp4";
 import phyrePoster from "../assets/video/phyre-poster.webp";
 import foxDemo from "../assets/video/alphafox-demo.mp4";
 import foxPoster from "../assets/video/alphafox-poster.webp";
+import allieDemo from "../assets/video/hello-allie-demo.mp4";
+import alliePoster from "../assets/video/hello-allie-poster.webp";
 
 // The big sections. `theme` picks the colors in index.css.
 // Update `status` as each app launches.
@@ -75,6 +77,26 @@ export const featured = [
     ],
   },
   {
+    id: "hello-allie",
+    theme: "allie",
+    title: "Hello Allie",
+    status: "In testing on Android",
+    summary:
+      "A voice companion for your phone. Hold the mic, ask anything, and Allie answers out loud in her own voice, in English or Spanish.",
+    points: [
+      "Five personalities, from Friendly and Funny to Sassy and Real Talk, change how she answers",
+      "A response log, saved answers, a memory you control by voice, and daily mood check-ins",
+      "Each account's chats, memory and settings are kept separate and can be deleted in the app",
+    ],
+    stack: ["React Native", "Expo", "Firebase", "Node.js", "Express", "OpenAI", "ElevenLabs"],
+    links: [],
+    // Demo recorded on the developer's own account; the email on the profile screen is blurred.
+    video: { src: allieDemo, poster: alliePoster, label: "Hello Allie demo video with sound, 2 minutes 5 seconds" },
+    phones: [
+      { src: allieLog, alt: "Hello Allie Response Log listing recent questions and Allie's answers" },
+    ],
+  },
+  {
     id: "grid-ops",
     theme: "grid",
     title: "Grid Ops Trainer",
@@ -111,12 +133,6 @@ export const more = [
     image: exam,
     url: "https://exam-junkie.vercel.app/",
     link: "Try the practice tests",
-  },
-  {
-    title: "Hello Allie",
-    kind: "Mobile app",
-    text: "A voice assistant that answers out loud and turns plain requests into reminders.",
-    image: helloAllie,
   },
   {
     title: "Allie AI Resume",
