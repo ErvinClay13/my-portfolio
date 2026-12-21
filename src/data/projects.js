@@ -133,10 +133,10 @@ export const film = {
   ],
   // Viewport playblasts from Maya classes, spring 2021, cropped to 3:2 and looped.
   maya: [
-    { src: mayaLuxoJump, poster: mayaLuxoJumpPoster, caption: "A desk lamp jumps a pit of spikes" },
-    { src: mayaLuxoBasketball, poster: mayaLuxoBasketballPoster, caption: "Two lamps play basketball" },
+    { src: mayaLuxoJump, poster: mayaLuxoJumpPoster, caption: "A desk lamp jumps a pit of spikes. I modeled and rigged the lamp myself" },
+    { src: mayaLuxoBasketball, poster: mayaLuxoBasketballPoster, caption: "Two lamps play basketball, using my lamp rig" },
     { src: mayaBaseball, poster: mayaBaseballPoster, caption: "Baseball pitch, Stewart rig by Animation Mentor" },
-    { src: mayaWalk, poster: mayaWalkPoster, caption: "Walk cycle" },
+    { src: mayaWalk, poster: mayaWalkPoster, caption: "Walk cycle, mannequin rig provided by my class" },
     { src: mayaMash, poster: mayaMashPoster, caption: "Effects study with MASH" },
   ],
 };
