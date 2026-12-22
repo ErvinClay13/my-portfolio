@@ -73,6 +73,7 @@ a { color: inherit; text-underline-offset: 4px; }
 .theme-fox { --bg: #8fd6ff; --fg: #12263f; --soft: #14428f; --btn: #b84300; }
 .theme-allie { --bg: #0e0b26; --fg: #f0f0ff; --soft: #b3a9ff; --btn: #7c6af7; --btn-fg: #fff; --edge: #2c2752; }
 .theme-allie .phone { border-color: #2c2752; }
+.theme-pet { --bg: #dddb00; --fg: #14150a; --soft: #00427f; --btn: #0059b8; }
 .theme-grid { --bg: #0b1220; --fg: #e8eefa; --soft: #5eead4; --btn: #5eead4; --btn-fg: #07201c; --edge: #2a3852; }
 
 /* Film */
