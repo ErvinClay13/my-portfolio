@@ -5,7 +5,7 @@ function Footer() {
     <footer className="footer">
       <div className="container footer-inner">
         <p>
-          © {new Date().getFullYear()} {profile.name}
+          © {new Date().getFullYear()} {profile.name} · Ape Code Studios
         </p>
         <p>
           <a href={profile.links.github} target="_blank" rel="noopener noreferrer">
