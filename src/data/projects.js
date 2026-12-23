@@ -156,11 +156,11 @@ export const more = [
   {
     title: "Allie AI Resume",
     kind: "Web app",
-    text: "Enter your background and Allie drafts the resume. A separate server keeps the AI key private.",
+    text: "Paste rough notes and a job posting, and Allie writes the whole resume, matched to the job. Downloads as a text PDF that hiring software can read, or a Word file.",
     image: allie,
     url: "https://ervinclay13.github.io/Allie-AI-Resume/",
     link: "Open the app",
-    stack: ["React", "Vite", "Node.js", "Express", "OpenAI API", "Render"],
+    stack: ["React", "Vite", "Node.js", "Express", "OpenAI API", "jsPDF", "docx", "Render"],
   },
   {
     title: "DJ Dej",
