@@ -5,6 +5,8 @@ import phyreHawt from "../assets/work/phyre-hawt.webp";
 import fox2 from "../assets/work/fox-2.webp";
 import foxFriends from "../assets/work/fox-friends.webp";
 import foxFall from "../assets/work/fox-fall.webp";
+import petClass from "../assets/work/teachers-pet-class.webp";
+import petStory from "../assets/work/teachers-pet-story.webp";
 import exam from "../assets/work/exam.webp";
 import allieLog from "../assets/work/allie-log.webp";
 import allie from "../assets/work/allie.webp";
@@ -105,6 +107,27 @@ export const featured = [
     video: { src: allieDemo, poster: alliePoster, label: "Hello Allie demo video with sound, 2 minutes 5 seconds" },
     phones: [
       { src: allieLog, alt: "Hello Allie Response Log listing recent questions and Allie's answers" },
+    ],
+  },
+  {
+    id: "teachers-pet",
+    theme: "pet",
+    title: "Teacher's Pet",
+    status: "Working demo, Android and iPhone app in development",
+    summary:
+      "A classroom app that keeps teachers, families and students connected. Teachers give points and share the day, parents follow along, and kids earn rewards and play learning games.",
+    points: [
+      "Points for one student, a group or the whole class, with attendance, reports and one-tap undo",
+      "Class stories, private messages with families, and a bus tracker parents can follow",
+      "Security rules keep each family to their own child, backed by automated tests",
+    ],
+    stack: ["React Native", "Expo", "Firebase", "Cloud Functions"],
+    // The demo is the app's real screens with a made-up class: npm run demo:web in the Teacher's Pet repo,
+    // copied into public/teachers-pet/.
+    links: [{ label: "Try the demo", url: `${import.meta.env.BASE_URL}teachers-pet/` }],
+    phones: [
+      { src: petClass, alt: "Teacher's Pet classroom: student tiles with points, and a message that Ben got 2 points for Great Work" },
+      { src: petStory, alt: "Teacher's Pet home screen with the class story, a post about a science day volcano" },
     ],
   },
   {

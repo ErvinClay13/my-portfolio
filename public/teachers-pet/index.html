@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Teacher's Pet demo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html { height: 100%; overflow: hidden; background: #dddb00; }
+  body { margin: 0; height: 100%; position: relative; overflow: hidden; background: #fff; }
+  #root { display: flex; height: 100%; }
+  /* On a computer the app sits in a phone-sized frame. The transform keeps
+     pop-ups inside the frame instead of covering the whole window. */
+  @media (min-width: 600px) {
+    html { display: grid; place-items: center; }
+    body {
+      width: 412px; height: min(880px, calc(100vh - 32px)); transform: translateZ(0);
+      border-radius: 36px; outline: 10px solid #1a1a1a;
+    }
+  }
+</style>
+</head>
+<body>
+<noscript>This demo needs JavaScript.</noscript>
+<div id="root"></div>
+<script src="app.js" defer></script>
+</body>
+</html>
