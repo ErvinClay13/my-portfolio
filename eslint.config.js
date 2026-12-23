@@ -5,7 +5,7 @@ import reactHooks from 'eslint-plugin-react-hooks'
 import reactRefresh from 'eslint-plugin-react-refresh'
 
 export default [
-  { ignores: ['dist', '.history'] },
+  { ignores: ['dist', '.history', 'public/teachers-pet'] }, // built demo bundle, not source
   {
     files: ['**/*.{js,jsx}'],
     languageOptions: {
