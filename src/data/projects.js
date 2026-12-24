@@ -188,10 +188,10 @@ export const more = [
   {
     title: "DJ Dej",
     kind: "Client website",
-    text: "A Chicago DJ's site with services, media and a spam-protected booking form.",
+    text: "A Chicago DJ's site with mixes, event flyers, reviews and a booking form.",
     image: djDej,
-    url: "https://github.com/ErvinClay13/Dj-Dej-Website",
-    link: "Read the code",
+    url: "https://ervinclay13.github.io/Dj-Dej-Website/",
+    link: "Visit the site",
     stack: ["React", "Vite", "EmailJS", "Google reCAPTCHA"],
   },
   {
