@@ -45,7 +45,7 @@ export const featured = [
       "Signers can highlight any passage and get a plain-English explanation from Claude before they sign",
       "Signing order, reminders, templates, bulk send and custom branding",
     ],
-    stack: ["Next.js", "React", "TypeScript", "Supabase", "Stripe", "Claude API"],
+    stack: ["Next.js", "React", "TypeScript", "PostgreSQL", "Supabase", "Stripe", "Claude API"],
     links: [{ label: "Visit usesignaire.com", url: "https://www.usesignaire.com/" }],
     windows: [{ src: signaire, alt: "Signaire home page: Get documents signed, without the fuss or the price tag" }],
   },
