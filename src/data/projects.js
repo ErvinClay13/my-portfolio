@@ -53,6 +53,26 @@ export const featured = [
     windows: [{ src: signaire, alt: "Signaire home page: Get documents signed, without the fuss or the price tag" }],
   },
   {
+    id: "diabeat",
+    theme: "diabeat",
+    title: "DiaBeat",
+    status: "In testing on Android",
+    summary:
+      "A diabetes companion for your phone. Log blood sugar, meals, medication, water and sleep, and see how they line up over time.",
+    points: [
+      "A daily check schedule with optional reminders, using suggested times or your own",
+      "Trends, time in range and an estimated A1C, with a PDF report to share with a care team",
+      "Tracks and explains readings against your own target range. It never suggests a dose",
+    ],
+    stack: ["React Native", "Expo", "Firebase", "Health Connect", "RevenueCat"],
+    links: [],
+    // Demo recorded on a separate demo build with a made-up person and readings.
+    video: { src: diabeatDemo, poster: diabeatPoster, label: "DiaBeat demo video with made-up readings, 42 seconds, no sound" },
+    phones: [
+      { src: diabeatChecks, alt: "DiaBeat daily check schedule with times and targets from fasting to bedtime" },
+    ],
+  },
+  {
     id: "phyre",
     theme: "phyre",
     title: "PHYRE",
@@ -110,26 +130,6 @@ export const featured = [
     video: { src: allieDemo, poster: alliePoster, label: "Hello Allie demo video with sound, 2 minutes 5 seconds" },
     phones: [
       { src: allieLog, alt: "Hello Allie Response Log listing recent questions and Allie's answers" },
-    ],
-  },
-  {
-    id: "diabeat",
-    theme: "diabeat",
-    title: "DiaBeat",
-    status: "In testing on Android",
-    summary:
-      "A diabetes companion for your phone. Log blood sugar, meals, medication, water and sleep, and see how they line up over time.",
-    points: [
-      "A daily check schedule with optional reminders, using suggested times or your own",
-      "Trends, time in range and an estimated A1C, with a PDF report to share with a care team",
-      "Tracks and explains readings against your own target range. It never suggests a dose",
-    ],
-    stack: ["React Native", "Expo", "Firebase", "Health Connect", "RevenueCat"],
-    links: [],
-    // Demo recorded on a separate demo build with a made-up person and readings.
-    video: { src: diabeatDemo, poster: diabeatPoster, label: "DiaBeat demo video with made-up readings, 42 seconds, no sound" },
-    phones: [
-      { src: diabeatChecks, alt: "DiaBeat daily check schedule with times and targets from fasting to bedtime" },
     ],
   },
   {
