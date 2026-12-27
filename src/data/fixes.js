@@ -10,7 +10,7 @@ export const fixes = [
   {
     app: "DiaBeat",
     title: "Health data shared between accounts",
-    problem: "When two people used the app on one phone, the second could see the first one's readings and medications.",
+    problem: "Found in testing, before the app was released: if two people used one phone, the second could see the first one's readings and medications.",
     cause: "Data on the phone was saved under one shared name instead of under each account.",
     fix: "Saved everything by account, then switched between two test accounts to confirm each one sees only its own information.",
   },

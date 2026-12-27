@@ -18,9 +18,9 @@ function App() {
       <main id="main">
         <Hero />
         <Projects />
+        <Fixes />
         <Film />
         <More />
-        <Fixes />
         <About />
         <Contact />
       </main>
